@@ -5,8 +5,8 @@
   "action_type": "node",
   "upstream": {
     "repository": "peter-evans/create-pull-request",
-    "synced_tag": "v8.1.1",
-    "synced_commit": "5f6978faf089d4d20b00c7766989d076bb2fc7f1",
+    "synced_tag": "v8.1.3",
+    "synced_commit": "3ffccacd46053766916f087ce41d627c0b8cf2d1",
     "archived": false
   },
   "build": {

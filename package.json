@@ -1,11 +1,12 @@
 {
-  "name": "create-pull-request",
+  "name": "@step-security/create-pull-request",
   "version": "8.0.0",
   "private": true,
   "description": "Creates a pull request for changes to your repository in the actions workspace",
   "main": "lib/main.js",
   "engines": {
-    "node": ">=24.4.0"
+    "node": ">=24",
+    "npm": ">=11"
   },
   "scripts": {
     "build": "tsc && ncc build",
@@ -26,6 +27,7 @@
     "request"
   ],
   "author": "step-security",
+  "publisher": "step-security",
   "license": "MIT",
   "bugs": {
     "url": "https://github.com/step-security/create-pull-request/issues"
@@ -40,30 +42,28 @@
     "@octokit/plugin-throttling": "^9.6.1",
     "@octokit/plugin-retry": "^7.2.1",
     "@octokit/request-error": "^6.1.8",
-    "axios": "^1.18.0",
+    "axios": "^1.22.0",
     "node-fetch-native": "^1.6.7",
-    "p-limit": "^6.2.0",
-    "uuid": "^9.0.1"
+    "p-limit": "^6.2.0"
   },
   "devDependencies": {
-    "@types/jest": "^29.5.14",
+    "@types/jest": "^30.0.0",
     "@types/node": "^18.19.130",
     "@typescript-eslint/eslint-plugin": "^7.18.0",
     "@typescript-eslint/parser": "^7.18.0",
-    "@vercel/ncc": "^0.38.4",
+    "@vercel/ncc": "^0.45.0",
     "eslint": "^8.57.1",
     "eslint-import-resolver-typescript": "^3.10.1",
     "eslint-plugin-github": "^4.10.2",
     "eslint-plugin-import": "^2.32.0",
     "eslint-plugin-jest": "^27.9.0",
-    "eslint-plugin-prettier": "^5.5.5",
-    "jest": "^29.7.0",
-    "jest-circus": "^29.7.0",
-    "jest-environment-jsdom": "^30.3.0",
-    "js-yaml": "^4.1.1",
-    "prettier": "^3.8.1",
-    "ts-jest": "^29.4.9",
+    "eslint-plugin-prettier": "^5.5.7",
+    "jest": "^30.5.2",
+    "jest-environment-jsdom": "^30.5.2",
+    "js-yaml": "^5.5.0",
+    "prettier": "^3.9.10",
+    "ts-jest": "^29.4.15",
     "typescript": "^5.9.3",
-    "undici": "^6.24.1"
+    "undici": "^6.29.1"
   }
 }
