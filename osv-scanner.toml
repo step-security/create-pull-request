@@ -1,0 +1,19 @@
+[[IgnoredVulns]]
+id = "GHSA-3g3m-2fjr-6pw4"
+reason = "Dev-only transitive dependency (Jest/ts-jest/ESLint test and lint tooling); not part of the runtime bundle. No fixed parent version available."
+
+[[IgnoredVulns]]
+id = "GHSA-c6wh-w8c3-cv3g"
+reason = "Dev-only transitive dependency (Jest/ts-jest/ESLint test and lint tooling); not part of the runtime bundle. No fixed parent version available."
+
+[[IgnoredVulns]]
+id = "GHSA-c859-jr93-m5j4"
+reason = "Dev-only transitive dependency (Jest/ts-jest/ESLint test and lint tooling); not part of the runtime bundle. No fixed parent version available."
+
+[[IgnoredVulns]]
+id = "GHSA-g3hv-75wg-m249"
+reason = "Dev-only transitive dependency (Jest/ts-jest/ESLint test and lint tooling); not part of the runtime bundle. No fixed parent version available."
+
+[[IgnoredVulns]]
+id = "GHSA-qxr8-q827-836c"
+reason = "Dev-only transitive dependency (Jest/ts-jest/ESLint test and lint tooling); not part of the runtime bundle. No fixed parent version available."
